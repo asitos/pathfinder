@@ -48,6 +48,12 @@ the all nighter pulled for this was genuinely fun though, just me in my room wit
 
 ## schema
 
+#### wiring
+
+![fritzing schema](assets/schema_bb.png)
+*fritzing schema*
+
+
 #### 1. power architecture (2S 18650 series)
 
 ```
